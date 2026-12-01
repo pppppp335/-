@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cultural-creative-department
+    runtime: static
+    buildCommand: echo "Static site; no build required"
+    staticPublishPath: .
+    autoDeploy: true
